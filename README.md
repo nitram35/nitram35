@@ -7,7 +7,7 @@ Hi, I'm Martin from
 <a href="https://www.utt.fr" target="_blank" style="text-decoration: none; color: #0073e6;"><b>UTT</b></a> 
 <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/c/c9/Logo_UTT_2018.svg/1200px-Logo_UTT_2018.svg.png" alt="UTT Logo" width="60" style="vertical-align: middle;">.
 <br><br>
-I gained hands-on experience in Data Engineering during my time at <b>L'Oréal</b>.
+I gained hands-on experience in Data Engineering during my time at <b>L'Oréal</b> and <b>BNP Paribas</b>.
 <br><br>
 I'm passionate about building robust data solutions and have a strong interest in cloud technologies and DevOps practices. I'm currently seeking a Data Engineer position where I can apply and grow my skills in a dynamic, data-driven environment.
 </p>
